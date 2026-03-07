@@ -13,7 +13,8 @@ def pontos1():
 
 def pontos2():
     global pontos
-    pontos -= 1
+    if pontos > 0:
+        pontos -= 1
     label1.configure(text=pontos)
 
 bt1 = tk.Button(root, text="+1 ponto", command=pontos1)
